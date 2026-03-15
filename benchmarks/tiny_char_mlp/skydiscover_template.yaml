@@ -1,0 +1,26 @@
+# Template only.
+# Keep the paths and objective, then adapt the field names to the current SkyDiscover CLI/schema.
+
+experiment_name: tiny_char_mlp
+algorithm: best_of_n
+iterations: 16
+candidates_per_iteration: 4
+
+candidate_program: benchmarks/tiny_char_mlp/initial_solution.py
+evaluator: benchmarks/tiny_char_mlp/evaluator.py
+research_brief: benchmarks/tiny_char_mlp/research_brief.md
+output_dir: runs/skydiscover
+
+objective:
+  metric: combined_score
+  goal: maximize
+
+model:
+  provider: litellm
+  name: ollama/qwen2.5-coder:7b
+
+notes:
+  - Start by mutating only the SEARCH_SPACE block.
+  - Promote changes only if they survive multiple seeds.
+  - Keep runtime short enough to support many cheap iterations.
+

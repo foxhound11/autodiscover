@@ -1,0 +1,84 @@
+the apprentice built a tiny lab in a cold room above the shop.
+every night the fans hummed and the keyboard clicked like rain.
+she fed the machine scraps of jokes, code, diary lines, and subway notes.
+the model learned slowly, then suddenly guessed the next character with style.
+one run loved short words and another loved long drifting sentences.
+the best run did not come from the biggest hidden layer.
+it came from a calmer learning rate and a cleaner split.
+the apprentice wrote that on paper because metrics lie when nobody watches.
+
+the city below moved in loops.
+delivery bikes hissed over wet streets.
+market stalls folded up at midnight.
+window lights blinked like tiny loss curves.
+
+she gave every experiment a stupid nickname.
+one was brick bird.
+one was moon clerk.
+one was velvet compiler.
+one was jazz overfitter.
+the names made the failures easier to remember.
+
+when the score improved, she reran the job with a fresh seed.
+half the miracles disappeared.
+the other half stayed and earned another hour of attention.
+she learned to fear lucky noise more than obvious bugs.
+
+the first corpus was made of rough little stories.
+a fox sold maps in the train station.
+a kid taught a drone to wait politely at red lights.
+a boxer read philosophy between rounds.
+a mechanic hid poems inside repair manuals.
+a cook tuned recipes the way traders tune positions.
+a tired teacher trained a tiny model before sunrise.
+
+some lines were boring on purpose.
+simple patterns teach clean lessons.
+repeated structure reveals what a model can compress.
+we do not need a giant dataset to learn the shape of a search loop.
+we need a benchmark that fails in honest ways.
+
+in the alley behind the shop, two friends argued about intelligence.
+one said bigger is better.
+the other said sharper evaluation wins.
+they were both right for different budgets.
+the cheap path begins with discipline.
+
+the apprentice kept a notebook called useful mistakes.
+do not trust a single seed.
+do not trust a single metric.
+do not trust a score that rises when runtime doubles.
+do not trust a model that only wins on one weird split.
+
+on friday she swapped the corpus for support tickets.
+the model learned apologies, urgency, and broken passwords.
+on saturday she swapped the corpus for code comments.
+the model learned terse verbs and lazy nouns.
+on sunday she mixed both and the outputs sounded like haunted customer service.
+
+that was when the project became fun.
+not because the model was smart.
+because the loop was alive.
+change the data.
+change the penalty.
+change the research brief.
+watch the search discover a different personality.
+
+the machine was tiny but the lesson was large.
+every lab is really two systems.
+there is the model you train.
+and there is the judge that decides what good means.
+if the judge is weak, the whole kingdom goes crooked.
+
+so she tuned the judge too.
+stability mattered.
+speed mattered.
+small models mattered.
+clarity mattered.
+the final score became a compact argument about what she valued.
+
+months later the room still hummed at night.
+the fans still sounded like rain.
+but now the apprentice could explain every line in the loop.
+that was the real upgrade.
+
